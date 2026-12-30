@@ -1,0 +1,10 @@
+# Use absolute paths without spaces. The parent checkout supplies AnalogLib.
+ANALOGLIB := ../ics55_ecos_analoglib
+COMMUNITY := /path/to/community
+MODEL := $(COMMUNITY)/model/ngspice/ICsprout_55LLULP1225_V1p1_hsp.lib
+NGSPICE := $(COMMUNITY)/tools/bin/ngspice
+XSCHEM := $(COMMUNITY)/x/usr/bin/xschem
+XSCHEM_SHAREDIR := $(COMMUNITY)/x/usr/share/xschem
+XSCHEMRC := $(COMMUNITY)/ics55/libs.tech/xschem/xschemrc
+PHYS_PYTHON := $(COMMUNITY)/.venv/bin/python
+# Alternatively, provide IVERILOG, IVFLAGS, VVP, YOSYS on the command line.
