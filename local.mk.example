@@ -1,5 +1,5 @@
 # Use absolute paths without spaces. The parent checkout supplies AnalogLib.
-ANALOGLIB := ../ics55_ecos_analoglib
+ANALOGLIB := ../ics55_analoglib
 COMMUNITY := /path/to/community
 MODEL := $(COMMUNITY)/model/ngspice/ICsprout_55LLULP1225_V1p1_hsp.lib
 NGSPICE := $(COMMUNITY)/tools/bin/ngspice

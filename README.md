@@ -1,6 +1,6 @@
 # ICS55 VREF · 1.2 V 参考缓冲器 · 0.1.0
 
-`ics55_vref` 为 [ICS55 BGR](https://github.com/XHTimmo/ics55_ecos_bgr) 提供高输入阻抗的单位增益缓冲。NMOS 差分对驱动 PMOS 高侧输出，固定下拉提供静态偏置，串联电阻与 MOM 电容补偿环路。设计用于 3.0–3.6 V 模拟域。工程评估版，未流片签核。
+`ics55_vref` 为 [ICS55 BGR](https://github.com/XHTimmo/ics55_bgr) 提供高输入阻抗的单位增益缓冲。NMOS 差分对驱动 PMOS 高侧输出，固定下拉提供静态偏置，串联电阻与 MOM 电容补偿环路。设计用于 3.0–3.6 V 模拟域。工程评估版，未流片签核。
 
 [SPICE](views/ics55_vref.sp) · [Xschem](views/xschem/ics55_vref.sch) · [符号](views/xschem/ics55_vref.sym) · [综合黑盒](views/ics55_vref.v)
 
